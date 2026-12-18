@@ -39,3 +39,8 @@ Quick start is above. For a real deployment you'll also need: The details below 
 
 **Gaming Mvp Observability Python: Observability**
 - **Gaming Mvp Observability Python:** Capture on the server (`POST /v1/errors/capture`); scrub PII before sending. Flags (`/v1/flags`), metrics (`/v1/metrics`), and logs (`/v1/logs`) are separate modules that share the same key.
+
+## Questions people ask
+
+**Is there an SDK I should install first?**  
+No. `src/infrai_client.py` reaches `metrics.report` over plain HTTP, which is why the whole setup is `python3` plus one environment variable. For a game backend observability example that is the entire dependency story.
